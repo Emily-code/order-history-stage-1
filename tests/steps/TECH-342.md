@@ -21,7 +21,7 @@ Test Step 2
   Source AC:        AC-1
   Precondition:     User A is logged in and on the order-history page. User B's orders #200101 and #200102 exist.
   Action:           Read the order list.
-  Expected Result:  Exactly 3 rows, in this order: #100303 (15.03.2026, Delivered, £19.99), #100302 (10.02.2026, Cancelled, £120.50), #100301 (05.01.2026, Delivered, £45.00). Orders #200101 and #200102 are not listed.
+  Expected Result:  Exactly 3 rows, in this order: #100303 (15.03.2026, Delivered, £19.99), #100302 (10.02.2026, Cancelled, £120.50), #100301 (05.01.2026, Delivered, £45.00). Orders #200101 and #200102 are not listed. [⚠ AMBIGUOUS: the card does not define how dates are displayed in the list; dates above are written as DD.MM.YYYY for readability only — display format needed from PO]
 
 Test Step 3
   Source AC:        AC-2
